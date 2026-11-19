@@ -3,6 +3,8 @@ import sqlite3
 from flask import Flask, request
 import config
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 app.config["SECRET_KEY"] = config.SECRET_KEY
 

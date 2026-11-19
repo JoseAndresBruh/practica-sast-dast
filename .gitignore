@@ -3,3 +3,5 @@
 __pycache__/
 *.db
 "@ | Out-File -Encoding utf8 .gitignore
+config.bat
+node_modules
